@@ -1,0 +1,63 @@
+{
+  "overall": {
+    "count": 1500,
+    "mttd_minutes": 5.896156,
+    "mttr_minutes": 21.716533,
+    "false_positive_pct": 33.0
+  },
+  "dispositions": {
+    "False Positive": 495,
+    "True Positive": 806,
+    "Benign Positive": 199
+  },
+  "severity": {
+    "Medium": 565,
+    "Critical": 294,
+    "Low": 217,
+    "High": 424
+  },
+  "categories": {
+    "Brute Force": {
+      "count": 388,
+      "mttd_minutes": 1.717784,
+      "mttr_minutes": 20.22079,
+      "false_positive_pct": 30.4124
+    },
+    "IAM Credential Abuse": {
+      "count": 135,
+      "mttd_minutes": 5.380864,
+      "mttr_minutes": 19.45716,
+      "false_positive_pct": 64.4444
+    },
+    "Lateral Movement": {
+      "count": 148,
+      "mttd_minutes": 19.798311,
+      "mttr_minutes": 20.522748,
+      "false_positive_pct": 29.0541
+    },
+    "Malware": {
+      "count": 231,
+      "mttd_minutes": 5.537518,
+      "mttr_minutes": 19.790909,
+      "false_positive_pct": 27.7056
+    },
+    "Phishing": {
+      "count": 307,
+      "mttd_minutes": 5.532628,
+      "mttr_minutes": 20.710423,
+      "false_positive_pct": 33.5505
+    },
+    "Privilege Escalation": {
+      "count": 220,
+      "mttd_minutes": 5.378939,
+      "mttr_minutes": 20.789697,
+      "false_positive_pct": 26.3636
+    },
+    "Ransomware": {
+      "count": 71,
+      "mttd_minutes": 5.072066,
+      "mttr_minutes": 50.162207,
+      "false_positive_pct": 30.9859
+    }
+  }
+}
