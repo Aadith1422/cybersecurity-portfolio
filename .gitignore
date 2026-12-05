@@ -1,0 +1,93 @@
+# ==========================================
+# Cybersecurity Portfolio - Git Ignore Rules
+# ==========================================
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Credentials and Secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.jks
+credentials.json
+secrets.json
+passwords.txt
+id_rsa
+id_ed25519
+.aws/
+.ssh/
+
+# Wazuh Credentials
+wazuh-passwords.txt
+wazuh-install-files.tar
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Ansible
+vault-password.txt
+vault_password.txt
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw Network Captures
+*.pcap
+*.pcapng
+*.cap
+
+# Memory Dumps
+*.dmp
+*.raw
+*.mem
+
+# Malware Samples
+malware/
+samples/
+*.exe
+*.dll
+*.apk
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Logs and Temporary Files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# IDE and Operating System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private Security Evidence
+private/
+unredacted/
+confidential/
+raw-evidence/
+sensitive-data/
+
+# Backup Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
