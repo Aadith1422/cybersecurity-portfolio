@@ -1,0 +1,3 @@
+# Configuration documentation
+
+[Detection catalog](detection-catalog.md) documents reported Wazuh rules. [Pipeline stages](../reports/pipeline-stages.md) and [technical report](../reports/Technical-Report.md) describe configuration and security policies. Full Jenkinsfile, Terraform, decoder XML and configuration exports were not supplied with the PDF; no executable versions are fabricated. Refer to the [original application repository](https://github.com/Aadith1422/DevSecOps-Flask-App) for source, subject to its availability. Never publish Terraform state, credentials, raw logs or unredacted infrastructure identifiers.
