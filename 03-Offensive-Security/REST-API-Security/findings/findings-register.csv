@@ -1,0 +1,17 @@
+id,scope,finding,source_severity,source_cvss,reported_observation_or_limit,recommended_control,verification_status
+API-01,V-API,Broken object level authorization,High,,Cross-account object access reported,Verify ownership and permissions for every object.,Source reported; not replayed
+API-02,V-API,Sensitive data exposure,High,,Sensitive fields and tokens reported in responses,Return allowlisted fields; never return session secrets unnecessarily.,Source reported; not replayed
+API-03,V-API,Information disclosure,Medium,,Internal identifiers exposed in comment responses,Remove internal identifiers and debug fields.,Source reported; not replayed
+API-04,V-API,Improper error handling,Medium,,Invalid OTP input returned HTTP 500,Validate input and return controlled client errors; keep diagnostic details internal.,Source reported; not replayed
+API-05,V-API,Excessive data exposure,High,,User-list response contained unnecessary sensitive fields,Use response schemas and object/property authorization.,Source reported; not replayed
+API-06,V-API,Lack of rate limiting,Medium,,Repeated OTP requests processed without throttling in test window,Apply account- and source-aware limits and monitor repeated failures.,Source reported; not replayed
+GQL-01,GraphQL training lab,Accessing private GraphQL posts,,,Private content/fields exposed,Enforce resolver-level object and field authorization.,Source reported; not replayed
+GQL-02,GraphQL training lab,Accidental exposure of private GraphQL fields,,,Sensitive account fields exposed,Remove secret fields from public schema; authorize fields and mutations.,Source reported; not replayed
+GQL-03,GraphQL training lab,Bypassing GraphQL brute force protections,,,Request-level controls insufficient for multiple operations,Limit authentication attempts per account and operation; cap query cost.,Source reported; not replayed
+GQL-04,GraphQL training lab,Finding a hidden GraphQL endpoint,,,Hidden API and unauthorized operations reported,Inventory endpoints; enforce resolver authorization; restrict schema discovery.,Source reported; not replayed
+GQL-05,GraphQL training lab,Performing CSRF exploits over GraphQL,,,State-changing requests lacked sufficient CSRF protection,Require CSRF protection for cookie-authenticated mutations; validate origins and content types.,Source reported; not replayed
+PET-01,Petstore demo,Broken access control,Critical,9.1,Deletion success reported; intended authorization policy not established.,Define expected policy; retest only in authorized replica,Unverified observation
+PET-02,Petstore demo,Missing rate limiting,High,7.5,30 successful responses reported; does not establish unlimited throughput.,Define expected policy; retest only in authorized replica,Unverified observation
+PET-03,Petstore demo,Broken authentication,High,8.2,Demo login response reported; no protected-session access verified.,Define expected policy; retest only in authorized replica,Unverified observation
+PET-04,Petstore demo,Improper input validation,Medium,6.5,Input echoed by API; no backend injection execution proven.,Define expected policy; retest only in authorized replica,Unverified observation
+PET-05,Petstore demo,IDOR pattern,Medium,6.8,Different public objects returned; private ownership policy not established.,Define expected policy; retest only in authorized replica,Unverified observation
