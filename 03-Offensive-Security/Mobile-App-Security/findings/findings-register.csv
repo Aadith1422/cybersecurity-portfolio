@@ -1,0 +1,48 @@
+Application,Source ID,Finding,Source table severity,Source score (not verified),Source CWE (not verified),Assessment scope,Source report
+DIVA,F-01,Exported NoteProvider with no permission,Critical,,CWE-926,Static evidence; runtime not established,APK_Static_Analysis_Report.md
+DIVA,F-02,SQL Injection via rawQuery,Critical,,CWE-89,Static evidence; runtime not established,APK_Static_Analysis_Report.md
+DIVA,F-03,Hardcoded credentials & credit card numbers,Critical,,CWE-798,Static evidence; runtime not established,APK_Static_Analysis_Report.md
+DIVA,F-04,WebView with JS enabled loading user-controlled URL,Critical,,CWE-79,Static evidence; runtime not established,APK_Static_Analysis_Report.md
+DIVA,F-05,Plaintext credential storage in unencrypted SQLite,High,,CWE-312,Static evidence; runtime not established,APK_Static_Analysis_Report.md
+DIVA,F-06,Insecure HTTP endpoint (no TLS),High,,CWE-319,Static evidence; runtime not established,APK_Static_Analysis_Report.md
+DIVA,F-07,Broad external storage permissions declared,Medium,,CWE-276,Static evidence; runtime not established,APK_Static_Analysis_Report.md
+DIVA,F-08,Multiple intent-filters without input validation,Medium,,CWE-20,Static evidence; runtime not established,APK_Static_Analysis_Report.md
+InsecureBankv2,STATIC-001,Exported activities — authentication bypass,Critical,9.8,CWE-926,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-002,Hardcoded AES encryption key,Critical,9.1,CWE-321,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-003,Credentials stored in SharedPreferences,Critical,8.8,CWE-312,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-004,All network traffic over plaintext HTTP,Critical,9.1,CWE-319,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-005,WebView file:// injection from external storage,Critical,8.8,CWE-73,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-006,"android:debuggable=""true"" in production",High,7.7,CWE-215,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-007,"android:allowBackup=""true"" — ADB extraction",High,6.8,CWE-530,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-008,Exported BroadcastReceiver without permission,High,7.5,CWE-926,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-009,Exported ContentProvider without permission,High,7.5,CWE-284,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-010,Hardcoded backdoor username,High,7.3,CWE-798,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-011,WebViewClient — no URL validation / SSL handling,Medium,5.9,CWE-297,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+InsecureBankv2,STATIC-012,Excessive and unjustified permissions,Info,N/A,CWE-250,Static evidence; runtime not established,InsecureBankv2_Security_Report.md
+AndroGoat,1,Exported Broadcast Receiver,Medium,,,Static evidence; runtime not established,androgoat_manifest_findings.md
+AndroGoat,2,Exported Service,Medium,,,Static evidence; runtime not established,androgoat_manifest_findings.md
+AndroGoat,3,Debuggable Flag Enabled,Medium,,,Static evidence; runtime not established,androgoat_manifest_findings.md
+AndroGoat,4,Backup Enabled (allowBackup),Medium,,,Static evidence; runtime not established,androgoat_manifest_findings.md
+AndroGoat,5,Cleartext Traffic Permitted,High,,,Static evidence; runtime not established,androgoat_manifest_findings.md
+AndroGoat,6,User Certificates Trusted,Medium,,,Static evidence; runtime not established,androgoat_manifest_findings.md
+AndroGoat,7,Unprotected Deep Link Handler,Informational,,,Static evidence; runtime not established,androgoat_manifest_findings.md
+InsecureShop,VULN-01,Hardcoded Credentials,Critical,9.4,CWE-798,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-02,Insecure Data Storage (SharedPreferences),High,5.5,CWE-312,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-03,Insecure Content Provider,Critical,6.2,CWE-926,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-04,WebView Misconfiguration & Arbitrary URL Loading,High,8.2,CWE-939,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-05,Broadcast Receiver Abuse,Medium,5.9,CWE-925,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-06,Improper SSL Certificate Validation,High,6.8,CWE-295,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-07,Exported Activity — Unprotected ResultActivity,Medium,5.1,CWE-926,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-08,AWS Cognito Identity Pool ID Exposed,Medium,5.0,CWE-312,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-09,Insecure Deep Link Handling,Medium,5.4,CWE-940,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+InsecureShop,VULN-10,Runtime Credential Interception (Frida),Low,4.1,CWE-200,Static + dynamic as reported,InsecureShop_Security_Assessment_Report.md
+DVIA-v2,F-01,Hardcoded Credentials in Binary,High,,CWE-798,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-02,Hardcoded Encryption Password,High,,CWE-321,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-03,Weak Key Derivation (PBKDF2 — 500 iterations),High,,CWE-916,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-04,Authentication State Stored in NSUserDefaults,Medium,,CWE-312,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-05,"Weak Cryptographic Algorithms (MD5, SHA-1)",Medium,,CWE-327,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-06,Sensitive Data in Local Storage,Medium,,CWE-312,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-07,Internal Endpoint Path Disclosure,Medium,,CWE-200,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-08,ATS Exception Configured (NSAllowsArbitraryLoads),Medium,,CWE-319,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-09,Source Code Path Disclosure,Low,,CWE-200,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
+DVIA-v2,F-10,Debug Logging Present in Production Binary,Low,,CWE-215,Static evidence; runtime not established,DVIA-v2_Static_Analysis_Report.md
