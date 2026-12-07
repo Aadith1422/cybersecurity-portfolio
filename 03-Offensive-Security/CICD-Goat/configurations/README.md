@@ -1,0 +1,2 @@
+# Configuration scope
+The supplied report is the source of observations, not an export of the lab configuration. Original Jenkinsfiles, Terraform files, credential stores and agent definitions are not included. Recommended baselines: protected pipeline definitions, zero controller executors, isolated build agents, least-privilege credentials, immutable dependencies, policy gates and verified SSH host keys.
