@@ -176,7 +176,7 @@ training environments and intentionally vulnerable applications.
 
 | Project | Security Focus | Documentation |
 |---|---|---|
-| AD Goat | Active Directory Security | [View Project](./03-Offensive-Security/AD-Goat/) |
+| Active Directory Security Assessment & Enumeration | AD Hardening, BloodHound, Identity Security | [View Project](./03-Offensive-Security/AD-Goat/) |
 | CI/CD Goat | Pipeline Security | [View Project](./03-Offensive-Security/CICD-Goat/) |
 | AWSGoat | AWS Cloud Security | [View Project](./03-Offensive-Security/AWSGoat/) |
 | AzureGoat | Azure Cloud Security | [View Project](./03-Offensive-Security/AzureGoat/) |
