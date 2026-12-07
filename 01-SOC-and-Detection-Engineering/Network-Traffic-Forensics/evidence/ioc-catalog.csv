@@ -1,0 +1,6 @@
+type,indicator,classification,source
+ipv4,2.56.57[.]108,historical suspicious destination; defanged; validate before blocking,section 8
+uri-path,/osk/,historical contextual pattern,section 8
+uri-path,/osk//main.php,callback-like request; contextual,section 8
+sha256,1ecee6ff37e03c1160b8bf66d5ca8dc784e0b35fb9fd105f0964b314d310c07f,reported archive hash; sensitive artifact; not recalculated,section 5
+sha256,43536adef2ddcc811c28d35fa6ce3031029a2424ad393989db36169ff2995083,legitimate library hash; context only; not a malicious hash,section 6
